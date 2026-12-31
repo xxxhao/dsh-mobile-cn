@@ -1,0 +1,8 @@
+node_modules/
+logs/
+docs/research/tmp-*/
+*.log
+.env
+dist/
+*.zst
+qrcode*.png

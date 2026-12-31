@@ -1,0 +1,22 @@
+DSH手机版
+Copyright (c) 2026 DSH手机版 contributors
+
+本作品是社区衍生作品，基于开源项目 saya-ch/dsh-mobile（DSH Mobile）二次开发（主要是安装、守护、诊断脚本与中文文档），
+并保留上游的版权与许可声明：
+
+  DSH Mobile
+  Copyright 2026 Guangqi Zhang
+  https://github.com/saya-ch/dsh-mobile
+  npm: https://www.npmjs.com/package/dsh-mobile
+  Licensed under the Apache License, Version 2.0 (see LICENSE in this repository)
+
+本项目不是 saya-ch 的官方项目，也不是 DeepSeek 官方产品，未获其背书。
+
+DeepSeek Harness（DSH）仅作为运行期依赖使用，本仓库不包含、不分发其源码或二进制；
+其版权与许可证归其权利人所有，请以其官方发布为准。
+
+本仓库不包含上游 dsh-mobile 的源码，也不重新分发上游的二进制文件（包括 Android APK 和
+运行时下载的 iroh、cloudflared、cpolar 等组件）。这些组件由上游插件或安装脚本在用户本机
+按需下载；其版本、许可与服务条款以上游说明为准（详见 THIRD_PARTY_NOTICES.md）。
+
+本作品按 Apache License 2.0 发布，完整条款见 LICENSE。

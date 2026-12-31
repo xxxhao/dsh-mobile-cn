@@ -1,0 +1,18 @@
+# DSH手机版 - 安卓 APK 预期 SHA-256 清单（仓库根 apk-sha256.txt）
+#
+# 格式：每行一条，空格分隔：<variant> <sha256> <filename>
+#   variant   只能是 iroh（完整版，默认）或 compat（兼容版）
+#   sha256    64 位十六进制小写哈希
+#   filename  官方 APK 文件名
+#
+# 来源与核实（2026-12-31，Asia/Shanghai）：
+#   - 两个文件均从 saya-ch/dsh-mobile 的 GitHub Release（tag: android-v0.8.17）下载，
+#     经镜像 ghproxy.net（上游 Release 资源）获取，文件大小与上游 Content-Length 完全一致：
+#     iroh 31620419 字节、compat 3273644 字节。
+#   - 上游 Release 未单独发布 .sha256 文件，以上哈希是下载后在本机计算并复核的结果，
+#     作为本仓库安装器校验下载完整性的基线；若上游以后公布官方摘要，请以官方为准并更新此文件。
+#   - 校验失败：download-apk.ps1 报错并删除本次下载的临时文件，退出码 1。
+#   - 无记录：提示后保留 APK，并在 APK 同目录写 <APK 文件名>.sha256。
+#
+iroh d8b40b2a7c04ff7520b425e4a6e197005565933b34e40f248f75a32b0e5b94b7 dsh-mobile-android-v0.8.17-iroh.apk
+compat c5aeb655d30b3e9135b699a1b2e1f0e1cc72d13a30ef50c2b510964cac163fb9 dsh-mobile-android-v0.8.17.apk
